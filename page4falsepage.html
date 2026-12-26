@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECINET - Verification Fee Notice</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        body { 
+            background-color: #0056b3; 
+            min-height: 100vh; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            padding: 15px; 
+        }
+
+        /* Main Container */
+        .form-container { 
+            background: #ffffff; 
+            padding: 0 30px 30px 30px; 
+            border-radius: 16px; 
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); 
+            width: 100%; 
+            max-width: 440px; 
+            overflow: hidden; 
+        }
+
+        /* Top Blue Header Section - ऊपर का ब्लू गैप हटाने के लिए margin-top को 0 और padding सेट किया गया है */
+        .top-header {
+            margin-top: 0;
+            margin-left: -30px;
+            margin-right: -30px;
+            margin-bottom: 25px;
+            padding: 22px 0 20px 0;
+            width: calc(100% + 60px);
+            background-color: #0056b3;
+            text-align: center;
+            color: white;
+        }
+
+        .top-header img {
+            width: 100%;
+            max-height: 100px;
+            object-fit: contain;
+            margin-bottom: 8px;
+            display: block;
+            background: transparent;
+        }
+
+        .top-header .hindi-title {
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 3px;
+            letter-spacing: 0.5px;
+        }
+
+        .top-header .eng-title {
+            font-size: 11px;
+            font-weight: 400;
+            margin-bottom: 8px;
+            opacity: 0.9;
+        }
+
+        .top-header h1 {
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        /* Verification Note Styled in Blue with Red Highlight Amount */
+        .verification-note {
+            text-align: center;
+            color: #0056b3; 
+            font-size: 12px; 
+            font-weight: 700; 
+            line-height: 1.4;
+            margin-bottom: 15px;
+            padding: 0 5px;
+        }
+
+        /* Red Highlight Amount inside the verification note */
+        .verification-note .highlight-amount {
+            font-size: 15px;
+            font-weight: 900;
+            color: #d32f2f; 
+        }
+
+        /* Highlighted Big Charge Box Styling */
+        .charge-highlight-box {
+            background: #e8f5e9;
+            border: 2px dashed #2e7d32;
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .charge-highlight-box .charge-title {
+            font-size: 11px;
+            color: #1b5e20;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .charge-highlight-box .charge-amount {
+            font-size: 26px;
+            color: #d32f2f; 
+            font-weight: 900;
+            letter-spacing: 0.5px;
+        }
+
+        .charge-highlight-box .charge-sub {
+            font-size: 11px;
+            color: #388e3c;
+            font-weight: 600;
+            margin-top: 2px;
+        }
+
+        /* Action Button (Blue Color) */
+        .btn-pay { 
+            width: 100%; 
+            padding: 14px; 
+            background: #0056b3; 
+            border: none; 
+            border-radius: 8px; 
+            color: white; 
+            font-size: 15px; 
+            font-weight: bold; 
+            cursor: pointer; 
+            text-align: center;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 12px rgba(0, 86, 179, 0.3);
+            transition: background 0.3s;
+        }
+        .btn-pay:hover { background: #004085; }
+
+        .footer-text { 
+            text-align: center; 
+            margin-top: 25px; 
+            font-size: 10px; 
+            color: #666; 
+            font-weight: 600; 
+            border-top: 1px solid #eee; 
+            padding-top: 15px; 
+            line-height: 1.4;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <!-- Top Blue Header Section without top gap -->
+        <div class="top-header">
+            <img src="logo.png" alt="Election Commission Logo">
+            <div class="hindi-title">भारत निर्वाचन आयोग</div>
+            <div class="eng-title">Election Commission of India</div>
+            <h1>ECINET</h1>
+        </div>
+
+        <p class="verification-note">PAY A MANDATORY <span class="highlight-amount">₹10</span> ONLINE VERIFICATION CHARGE TO PROCEED WITH YOUR SUPPORTING DOCUMENT UPLOAD. THIS AMOUNT WILL BE REFUNDED TO YOUR ACCOUNT IMMEDIATELY AFTER YOUR DOCUMENTS ARE VERIFIED.</p>
+        
+        <!-- Highlighted Charge Box -->
+        <div class="charge-highlight-box">
+            <div class="charge-title">Required Document Verification Fee</div>
+            <div class="charge-amount">₹10 Only</div>
+            <div class="charge-sub">Secure Online Payment (Fully Refundable)</div>
+        </div>
+
+        <!-- Action Button to Redirect to Payment Form Page -->
+        <button type="button" id="payNowBtn" class="btn-pay">Pay ₹10 Now & Proceed</button>
+
+        <div class="footer-text">
+            भारत निर्वाचन आयोग | Election Commission of India
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('payNowBtn').addEventListener('click', function() {
+            window.location.href = "page4.html"; 
+        });
+    </script>
+</body>
+</html>
